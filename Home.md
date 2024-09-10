@@ -1,0 +1,128 @@
+ALURAFLIX
+
+ATRAVÉS DO ARANHAVERSO SUPERA O PRIMEIRO FILME?
+#homem-aranha<header>ALURAFLIX</header>
+<header>ALURAFLIX</header>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/gt_fAE1Eg2Q?si=EEv-tsY_b1B2OwKE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><body>
+    <header>ALURAFLIX</header>
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head><head>
+<link rel="stylesheet" href="styles.css">
+<title>Aluraflix</title>
+</head><html lang="pt-BR">
+<head>
+<!-- código omitido -->
+
+<section class="categoria">
+  <h2>Filmes e séries</h2>
+  <div class="categoria-videos">
+    <!-- código omitido -->
+  </div>
+</section>header {
+/* código omitido */
+
+.categoria {
+  padding-left: 20px;
+  padding-right: 20px;
+}body {
+<section class="categoria">
+    <h2>Filmes e séries</h2>
+    <div class="categoria-videos">
+    </div>
+</section>  color: white;
+<body>
+    <div> 1 </div>
+    <div> 2 </div>
+    <div> 3 </div>
+</body>  background: black;
+
+  margin: 0px;
+<section class="categoria">
+    <h2>Filmes e séries</h2>
+    <div class="categoria-videos">
+        <img src="video1.jpg" alt="Vídeo 1">
+        <img src="video2.jpg" alt="Vídeo 2">
+        <img src="video3.jpg" alt="Vídeo 3">
+    </div>
+</section>  font-family: "Chakra Petch", sans-serif;
+.portfolio img {
+    opacity: 0.5;
+}
+.portfolio img:hover {
+    opacity: 1.0;
+}}<head>
+    <!-- Código omitido -->
+
+    <title>Guiminamflix</title>
+</head>
+
+<body>
+    <header>GUIMINAMFLIX</header>
+
+    <!-- Código omitido -->
+</body><head>
+    <!-- Código omitido -->
+
+    <title>Guiminamflix</title>
+</head>
+
+<body>
+    <header>GUIMINAMFLIX</header>
+
+    <!-- Código omitido -->
+</body>header {
+  border-bottom: solid 2px rgb(42, 122, 228);
+  padding: 20px;
+  font-size: 32px;
+  color: rgb(42, 122, 228);
+}
+
+section {
+  background: rgb(184, 156, 213);
+  padding-bottom: 80px;
+  padding-top: 80px;
+  display: flex;
+  justify-content: center;
+}
+
+.chamada-texto {
+  margin-right: 5%;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+p {
+  font-size: 20px;
+}    border-bottom: solid 2px rgb(42, 122, 228);
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(42, 122, 228);
+body {
+    color: white;
+    background: black;
+    margin: 0px;
+}
+
+header {
+    border-bottom: solid 2px rgb(42, 122, 228);
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(42, 122, 228);
+}
+
+section {
+    background: rgb(184,156,213);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
